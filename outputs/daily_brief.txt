@@ -1,0 +1,15 @@
+Daily Restaurant Intelligence
+
+Performance
+- Revenue: EUR 247,730.50
+- Avg Order: EUR 24.77
+- Top Category: Main Course
+- Most Used Payment Method: Cash
+
+Operations
+- Dinner hours generate the highest revenue.
+- Weekend sales outperform weekdays.
+- The single strongest revenue hour is 16:00.
+
+Recommendation
+Protect staffing and prep around 16:00, then test a focused main course upsell during the strongest service window.

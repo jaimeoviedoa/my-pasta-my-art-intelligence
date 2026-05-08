@@ -1,0 +1,81 @@
+{
+  "total_revenue": 247730.5,
+  "average_order_revenue": 24.77,
+  "top_selling_menu_items": [
+    {
+      "Menu Item": "Tiramisu",
+      "quantity_sold": 3148,
+      "revenue": 20462.0
+    },
+    {
+      "Menu Item": "Fettuccine Alfredo",
+      "quantity_sold": 3089,
+      "revenue": 40157.0
+    },
+    {
+      "Menu Item": "Panna Cotta",
+      "quantity_sold": 3016,
+      "revenue": 16588.0
+    },
+    {
+      "Menu Item": "Lasagna",
+      "quantity_sold": 2999,
+      "revenue": 34488.5
+    },
+    {
+      "Menu Item": "Gelato",
+      "quantity_sold": 2998,
+      "revenue": 13491.0
+    }
+  ],
+  "top_categories": [
+    {
+      "Category": "Main Course",
+      "quantity_sold": 11985,
+      "revenue": 139581.5
+    },
+    {
+      "Category": "Appetizer",
+      "quantity_sold": 8633,
+      "revenue": 57608.0
+    },
+    {
+      "Category": "Dessert",
+      "quantity_sold": 9162,
+      "revenue": 50541.0
+    }
+  ],
+  "busiest_hours": [
+    {
+      "Hour": 16,
+      "quantity_sold": 1329,
+      "revenue": 11487.0
+    },
+    {
+      "Hour": 8,
+      "quantity_sold": 1323,
+      "revenue": 10935.0
+    },
+    {
+      "Hour": 22,
+      "quantity_sold": 1315,
+      "revenue": 11207.5
+    },
+    {
+      "Hour": 20,
+      "quantity_sold": 1306,
+      "revenue": 10514.0
+    },
+    {
+      "Hour": 15,
+      "quantity_sold": 1293,
+      "revenue": 10857.5
+    }
+  ],
+  "most_used_payment_method": {
+    "method": "Cash",
+    "transactions": 3374,
+    "share": 0.3374
+  },
+  "row_count": 10000
+}
